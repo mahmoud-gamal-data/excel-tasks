@@ -16,6 +16,20 @@ Three exercise sheets sit alongside it, one each for VLOOKUP, XLOOKUP and INDEX/
 
 I used this file to practise Excel tables, named ranges (`Ecommerce_Sales`, `Sales_Amount`), sorting and filtering.
 
+### `call-center-practice.xlsx`
+
+1,000 call records: call number, customer ID, call duration in seconds, the representative who took it (R01 to R05), date of call, purchase amount, satisfaction rating, financial year, day of week, a duration bucket and a rounded rating.
+
+The pivot sheets answer specific questions: which representative handled the most calls, which month is busiest, whether the workload is spread evenly, which call-duration range is most common, and which day has the best satisfaction. There is also an insights sheet, and a dashboard sheet I have not finished.
+
+This is the strongest of the four. It is where I answered questions with pivot tables and charts instead of practising a function.
+
+### `normalization-exercise.xlsx`
+
+A database normalisation exercise worked by hand on a property-rentals dataset: the flat rentals table I started from, then the same data in 1NF, 2NF and 3NF, with customers, properties, owners and rentals split into separate relations.
+
+This is the groundwork under the star and snowflake schemas in my dashboard projects.
+
 ## What I took from these
 
 - Looking a value up across a large table and getting the same answer with three different functions.
