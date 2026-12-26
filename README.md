@@ -1,6 +1,6 @@
-# Excel practice
+# Excel tasks
 
-The first Excel workbooks I built while starting out in data analysis, kept as a record of the groundwork rather than as finished projects.
+My Excel tasks and exercises from when I started in data analysis, kept as a record of the groundwork rather than as finished projects.
 
 ## Files
 
